@@ -1,0 +1,19 @@
+{
+  "name": "italianpolicecertificate",
+  "version": "1.0.0",
+  "description": "Italian criminal record certificates from abroad for visas and immigration: sets, price, dates.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@italianpolicecertificate.com"
+  },
+  "homepage": "https://italianpolicecertificate.com/agents",
+  "privacyPolicyUrl": "https://italianpolicecertificate.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/italianpolicecertificate-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "italianpolicecertificate",
+    "italian-police-certificate"
+  ]
+}

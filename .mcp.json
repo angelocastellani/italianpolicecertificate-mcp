@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "italianpolicecertificate": {
+      "type": "http",
+      "url": "https://italianpolicecertificate.com/mcp?src=plugin"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "italianpolicecertificate",
+  "version": "1.0.0",
+  "description": "Italian criminal record certificates from abroad for visas and immigration: sets, price, dates.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "italianpolicecertificate": {
+      "httpUrl": "https://italianpolicecertificate.com/mcp?src=gemini"
+    }
+  }
+}

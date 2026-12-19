@@ -1,0 +1,16 @@
+{
+  "name": "italianpolicecertificate-mcp",
+  "description": "Italian Police Certificate: Italian criminal record certificates from abroad for visas and immigration: sets, price, dates.",
+  "owner": {
+    "name": "Shoshin Labs",
+    "email": "hello@italianpolicecertificate.com"
+  },
+  "plugins": [
+    {
+      "name": "italianpolicecertificate",
+      "source": "./",
+      "description": "Italian criminal record certificates from abroad for visas and immigration: sets, price, dates.",
+      "version": "1.0.0"
+    }
+  ]
+}
